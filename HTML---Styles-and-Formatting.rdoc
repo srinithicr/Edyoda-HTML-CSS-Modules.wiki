@@ -10,7 +10,7 @@ Suppose i have an image on my webpage.
 
 * px --> Pixel is unit used to define the dimensions
 
-* the extra spacesin between edges of screen can be removed using "Margin".  
+* the extra spaces in between edges of screen can be removed using "Margin".  
 
 * < body style="margin: 0" > margin is a space outside a element
 
