@@ -4,7 +4,8 @@ we can use CSS- Cascading Style Sheets for providing styles to the webpage.
  
 * to create a style , Use an Attribute called "style". 
 Suppose i have an image on my webpage. 
-<img src = "https://images-na.ssl-images-amazon.com/images/I/51yrR0KB2UL.jpg" style = "width:100%; height:600px" alt = "image missing" >
+<img src = "https/images-na.ssl-images-amazon.com/images/I/51yrR0KB2UL.jpg" style = "width:100%; height:600px" alt = "image missing" >
+
 <br>
 
 * px --> Pixel is unit used to define the dimensions
@@ -24,7 +25,8 @@ Suppose i have an image on my webpage.
 <p style = "padding: 16px; line-height:1.5;">
 
 Padding can be given for a specific side
-<p style="padding-left = 16x"
+<p style="padding-left = 16x; ">
+
 
 
 
