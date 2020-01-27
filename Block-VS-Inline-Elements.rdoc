@@ -1,0 +1,33 @@
+1. A block-level element always starts on a new line and takes up the full width available . Eg : <div>
+2. An inline element does not start on a new line and only takes up as much width as necessary.
+
+Block Elements:
+Lets use DIV element. Div is a container for other HTML elements. can contain <p> <h>,  if u change the styling for <div> , it get updated for the children elements.
+        <div style="background-color: lightblue; font- 
+         size=48px ">
+        <h2> this is a heading </h2>
+        <p> this is a para </p>
+        </div> 
+by default its block elements that is executed
+
+Inline Elements: 
+
+Span is a inline element to have multiple elements in one line. 
+ 
+      <span style="background-color: lightblue"> Home </span> 
+      <span style="background-color: lightgreen"> Profile </span>
+      <span style="background-color: lightgreen"> About </span>
+      <span style="background-color: lightblue; padding:12px; font-size:24px"> Contact </span>
+
+Use a div element to give a common background color for all the span elements. 
+
+For example
+
+ <div style="background-color: lightseagreen;">
+ <span style="background-color: lightblue"> Home </span> 
+ <span style="background-color: lightgreen"> Profile </span>
+ <span style="background-color: lightgreen"> About </span>
+ <span style="background-color: lightblue; padding:12px; font-
+ size:24px"> Contact </span> 
+ </div>
+
