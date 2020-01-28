@@ -8,3 +8,25 @@ One way of doing it is give styling to every <P> element and <img src> element o
 Similarly like above , i have to go to every paragraph and give the same styling. 
 
 Instead I can use Class Attribute to do the styling.  
+<p class ="class-name"> this is a para </p>
+
+in a css file : type the class 
+.class-name
+{
+width:50%;
+line-height:1.5;
+}
+
+to type in a html file itself 
+create a style tag.
+<style>
+.class-name
+{
+width:50%;
+line-height:1.5; 
+and many other styling can be done here. 
+}
+</style> 
+
+
+
