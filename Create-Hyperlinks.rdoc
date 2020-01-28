@@ -1,0 +1,15 @@
+Create a hyperlink in HTML. 
+Link could be a text , an image, or any other webpage / html element. 
+It can redirect to a web page or website .
+
+Use <a> to add link 
+<a href = "www.edyoda.com"> Edyoda page </a> - If the person clicks on this edyodapage , it redirects the page to edyoda.com in the same tab
+
+To make it open on a new tab - use Attribute Target
+<a href = "www.edyoda.com" target="_blank" > Edyoda page </a> - If the person clicks on this edyodapage , it redirects the page to edyoda.com
+
+TO create an image link, 
+<a href="https.edyoda.com" target="
+_blank">
+<img src ="imagelink" alt = "image missing" width=50%>
+</a>
