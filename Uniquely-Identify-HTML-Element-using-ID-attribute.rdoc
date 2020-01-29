@@ -49,6 +49,10 @@ suppose
 <li style = "display: inline" > <a href="index.html/#color-section3" > section3 </li>  
 </ul>
 
+So when i click on section1 , it goes to landing section 1 because the ID refers to Landing section 1. 
+
+So when i click on section2 , it goes to landing section 1 because the ID refers to Landing section 2. 
+
 
 
 
